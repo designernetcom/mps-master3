@@ -140,6 +140,8 @@ hr {
 /*Section Padding CSS*/
 .section-padding {
   padding: 0px 0;
+  margin-bottom: 20px;
+  margin-top: 39px;
 }
 @media only screen and (min-width: 992px) and (max-width: 1200px) {
   .section-padding {
@@ -407,7 +409,7 @@ input.form-control {
 }
 
 .container {
-  max-width: 1200px;
+  max-width: 1380px;
 }
 
 .btn:focus,
@@ -7258,7 +7260,7 @@ span.cat-item-num {
   font-size: 15px;
   font-weight: 400;
   padding: 20px 0;
-  background: #00457C;
+  background:#00457c;
   border-top: 1px solid #222;
 }
 .footer-bottom p {
@@ -7661,6 +7663,7 @@ span.form-icon.text-icon:before {
   font-size: 20px;
   font-weight: bold;
   color:white;
+  /* margin-left: 69px; */
   margin-bottom: 15px;
 }
 
